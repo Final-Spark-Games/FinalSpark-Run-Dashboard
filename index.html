@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinalSpark run data</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="top-title">
+      <h1>FinalSpark run data</h1>
+      <p class="top-sub" id="built"></p>
+    </div>
+    <p class="top-help">Runs are scored by how far they got: the floor they ended on, like a placement. An artifact's
+      <b>gain</b> is how many floors further its runs went than every run that was still alive on the floor it was
+      first worn on, so artifacts found late aren't flattered by the runs that lived long enough to find them.</p>
+  </header>
+  <nav class="filters" id="filters" aria-label="Which runs"></nav>
+  <main id="main"></main>
+</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<noscript>This page needs JavaScript.</noscript>
+<script src="gate.js"></script>
+</body>
+</html>
